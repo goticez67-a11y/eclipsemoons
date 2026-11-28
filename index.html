@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GDA: San Sebastián</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="loading-screen" aria-label="Pantalla de carga de GDA: San Sebastián">
+    <div class="background" aria-hidden="true">
+      <div class="sky-glow"></div>
+      <div class="sun"></div>
+      <div class="clouds"><span></span><span></span><span></span></div>
+      <div class="horizon">
+        <div class="island"><span class="island-dark"></span></div>
+        <div class="city"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="sea">
+        <div class="sun-path"></div>
+        <div class="wave-lines"></div>
+        <div class="foam foam-one"></div>
+        <div class="foam foam-two"></div>
+      </div>
+      <div class="beach"><div class="beach-shadow"></div></div>
+      <div class="grain"></div>
+      <div class="cinema-vignette"></div>
+    </div>
+
+    <header class="brand">
+      <div class="brand-kicker">GDA PRESENTA</div>
+      <h1><span>SAN</span> SEBASTIÁN</h1>
+    </header>
+
+    <div class="location-chip">
+      <span class="pulse"></span>
+      <div><small>LOCALIZACIÓN</small><strong>DONOSTIA · ESPAÑA</strong></div>
+    </div>
+
+    <div class="load-panel">
+      <div class="load-copy">
+        <span id="loadingLabel">CARGANDO EL PARAÍSO</span>
+        <span id="progressText">0%</span>
+      </div>
+      <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+    </div>
+
+    <button class="sound-button" id="soundButton" type="button" aria-label="Activar sonido">
+      <span class="sound-icon"><i></i><i></i><i></i></span>
+      <span id="soundText">ACTIVAR SONIDO</span>
+    </button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
